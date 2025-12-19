@@ -1,0 +1,7 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   162  100    36  100   126    177    620 --:--:-- --:--:-- --:--:--   798
+
+
+HTTP Status: 400
+Time: 0.203174s

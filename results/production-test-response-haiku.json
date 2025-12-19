@@ -1,0 +1,1 @@
+{"error":"Orchestration failed: Frontend Agent failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"max_tokens: 8000 > 4096, which is the maximum allowed number of output tokens for claude-3-haiku-20240307\"},\"request_id\":\"req_011CUfhK1pNGJjPmjSQ5zJZr\"}"}

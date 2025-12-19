@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+/* CSS Custom Properties for theming */
+@layer base {
+  :root {
+    /* Light mode colors */
+    --background: 255 255 255; /* white */
+    --background-secondary: 249 250 251; /* gray-50 */
+    --background-tertiary: 243 244 246; /* gray-100 */
+    --foreground: 17 24 39; /* gray-900 */
+    --foreground-secondary: 75 85 99; /* gray-600 */
+    --foreground-tertiary: 156 163 175; /* gray-400 */
+    --border: 229 231 235; /* gray-200 */
+    --accent-primary: 255 0 110; /* pink-500 */
+    --accent-secondary: 0 0 0; /* black */
+  }
+
+  .dark {
+    /* Dark mode colors from VIBD brand */
+    --background: 3 3 3; /* #030303 */
+    --background-secondary: 29 29 29; /* #1D1D1D */
+    --background-tertiary: 24 24 24; /* #181818 */
+    --foreground: 255 255 255; /* white */
+    --foreground-secondary: 128 128 128; /* #808080 */
+    --foreground-tertiary: 102 102 102; /* #666666 */
+    --border: 42 42 42; /* #2A2A2A */
+    --accent-primary: 245 213 99; /* #F5D563 golden yellow - primary brand color */
+    --accent-secondary: 255 215 0; /* #FFD700 hover state golden */
+  }
+
+  * {
+    border-color: rgb(var(--border));
+  }
+
+  body {
+    background-color: rgb(var(--background));
+    color: rgb(var(--foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom utility classes for dark mode */
+.bg-background {
+  background-color: rgb(var(--background));
+}
+
+.bg-background-secondary {
+  background-color: rgb(var(--background-secondary));
+}
+
+.bg-background-tertiary {
+  background-color: rgb(var(--background-tertiary));
+}
+
+.text-foreground {
+  color: rgb(var(--foreground));
+}
+
+.text-foreground-secondary {
+  color: rgb(var(--foreground-secondary));
+}
+
+.text-foreground-tertiary {
+  color: rgb(var(--foreground-tertiary));
+}
+
+.border-border {
+  border-color: rgb(var(--border));
+}
+
+.bloom-gradient {
+  background: linear-gradient(135deg, #ff006e 0%, #ff4e8d 50%, #ff8fab 100%);
+  filter: blur(60px);
+  opacity: 0.6;
+}
+
+.bloom-icon {
+  background: linear-gradient(135deg, #ff006e 0%, #ff8fab 100%);
+  box-shadow: 0 8px 32px rgba(255, 0, 110, 0.3);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Accordion animations */
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+.animate-accordion-down {
+  animation: accordion-down 0.2s ease-out;
+}
+
+.animate-accordion-up {
+  animation: accordion-up 0.2s ease-out;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--background-secondary));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--foreground-tertiary) / 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--foreground-tertiary) / 0.7);
+}
+
+/* Dark mode specific scrollbar */
+.dark::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+.dark::-webkit-scrollbar-thumb {
+  background: #3A3A3A;
+}
+
+.dark::-webkit-scrollbar-thumb:hover {
+  background: #4A4A4A;
+}
+
+/* Landing page animations */
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Glass panel effect */
+.glass-panel {
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}

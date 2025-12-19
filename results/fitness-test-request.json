@@ -1,0 +1,9 @@
+{
+  "parsedIntent": {
+    "appName": "Fitness Tracker",
+    "appType": "webapp",
+    "intentType": "create",
+    "description": "Build a fitness tracking app with workout logging and progress charts"
+  },
+  "intentType": "create"
+}

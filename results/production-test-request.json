@@ -1,0 +1,14 @@
+{
+  "parsedIntent": {
+    "intentType": "create",
+    "appType": "crud-app",
+    "appName": "Todo List App",
+    "description": "A simple todo list app with user authentication",
+    "features": ["Task creation", "Task completion", "Task deletion", "User authentication"],
+    "needsDatabase": true,
+    "needsAuth": true,
+    "authType": "email",
+    "complexity": "simple",
+    "suggestedTech": ["React", "Firebase", "Firestore"]
+  }
+}

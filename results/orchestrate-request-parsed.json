@@ -1,0 +1,23 @@
+{
+  "intentType": "create",
+  "appType": "crud-app",
+  "appName": "Goal Tracking App",
+  "description": "A goal-setting app with user authentication, goal creation, and progress tracking",
+  "features": [
+    "User authentication",
+    "Goal creation",
+    "Progress tracking",
+    "Percentage completion"
+  ],
+  "needsDatabase": true,
+  "needsAuth": true,
+  "authType": "email",
+  "integrations": [],
+  "complexity": "medium",
+  "suggestedTech": [
+    "React",
+    "Firebase",
+    "Firestore"
+  ],
+  "currentAppContext": null
+}

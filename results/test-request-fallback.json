@@ -1,0 +1,19 @@
+{
+  "parsedIntent": {
+    "appName": "Simple Todo App",
+    "appType": "productivity",
+    "description": "A simple todo app with add and delete functionality",
+    "coreFunctionality": "Users can add new todos, view their list, and delete completed items",
+    "targetAudience": "general users",
+    "technicalLevel": "beginner",
+    "needsDatabase": false,
+    "intentType": "create_new",
+    "features": [
+      "Add new todos",
+      "Display todo list",
+      "Delete todos",
+      "Mark as complete"
+    ]
+  },
+  "intentType": "create_new"
+}

@@ -1,0 +1,6 @@
+export { HeroSection } from './HeroSection'
+export { ValuePropsSection } from './ValuePropsSection'
+export { FeaturesSection } from './FeaturesSection'
+export { ProductShowcase } from './ProductShowcase'
+export { FAQSection } from './FAQSection'
+export { CTASection } from './CTASection'

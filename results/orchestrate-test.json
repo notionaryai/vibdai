@@ -1,0 +1,4 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   797  100   222  100   575    225    583 --:--:-- --:--:-- --:--:--   808100   797  100   222  100   575    225    583 --:--:-- --:--:-- --:--:--   808
+{"error":"Orchestration failed: Architecture Agent failed: 404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-3-5-sonnet-latest\"},\"request_id\":\"req_011CUfMxgx33JwKJopsqkRkH\"}"}

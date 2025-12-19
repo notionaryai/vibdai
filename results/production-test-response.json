@@ -1,0 +1,1 @@
+{"error":"Orchestration failed: Architecture Agent failed: 404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-3-sonnet-20240229\"},\"request_id\":\"req_011CUfgxUb71TQiWA3uzkcQk\"}"}

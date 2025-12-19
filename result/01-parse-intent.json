@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "parsedIntent": {
+    "appName": "fitness-tracker",
+    "appType": "productivity",
+    "description": "A fitness tracking application that allows users to log workouts and visualize their progress through interactive charts.",
+    "features": [
+      "Workout logging",
+      "Exercise database",
+      "Progress tracking",
+      "Interactive charts and graphs",
+      "Workout history",
+      "Personal statistics",
+      "Goal setting",
+      "Exercise categories"
+    ],
+    "requiresAuth": true,
+    "requiresDatabase": true,
+    "requiresPayments": false,
+    "complexity": "complex",
+    "estimatedFiles": 28,
+    "targetAudience": "Fitness enthusiasts and people looking to track their exercise routines",
+    "designPreferences": {
+      "colorScheme": "energetic blues and greens",
+      "style": "modern"
+    }
+  },
+  "cached": false,
+  "duration": 5004,
+  "tokensUsed": 636
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Landing Page",
+  "type": "landing-page",
+  "description": "Modern landing page with hero, features, and contact form",
+  "version": "1.0.0",
+  "requiredFeatures": ["hero", "cta", "contact-form"],
+  "optionalFeatures": ["testimonials", "pricing", "faq"],
+  "needsDatabase": false,
+  "needsAuth": false,
+  "components": [
+    {
+      "name": "Hero",
+      "path": "components/Hero.tsx",
+      "variables": ["title", "subtitle", "ctaText", "ctaLink"]
+    },
+    {
+      "name": "Features",
+      "path": "components/Features.tsx",
+      "variables": ["features"]
+    },
+    {
+      "name": "ContactForm",
+      "path": "components/ContactForm.tsx",
+      "variables": ["formEndpoint"]
+    }
+  ],
+  "pages": [
+    {
+      "name": "Home",
+      "path": "pages/index.tsx",
+      "route": "/"
+    }
+  ],
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^14.0.0",
+    "tailwindcss": "^3.4.0"
+  }
+}

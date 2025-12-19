@@ -1,0 +1,880 @@
+{
+  "success": true,
+  "architecturePlan": {
+    "files": [
+      {
+        "path": "next.config.js",
+        "type": "config",
+        "purpose": "Next.js configuration with image optimization and environment variables",
+        "dependencies": [],
+        "estimatedTokens": 2000,
+        "priority": 1
+      },
+      {
+        "path": "tailwind.config.ts",
+        "type": "config",
+        "purpose": "Tailwind CSS configuration with custom colors for energetic blues and greens",
+        "dependencies": [],
+        "estimatedTokens": 2000,
+        "priority": 1
+      },
+      {
+        "path": "tsconfig.json",
+        "type": "config",
+        "purpose": "TypeScript configuration for Next.js app with strict settings",
+        "dependencies": [],
+        "estimatedTokens": 2000,
+        "priority": 1
+      },
+      {
+        "path": ".env.local.example",
+        "type": "config",
+        "purpose": "Environment variables template for Supabase configuration",
+        "dependencies": [],
+        "estimatedTokens": 1000,
+        "priority": 1
+      },
+      {
+        "path": "app/globals.css",
+        "type": "style",
+        "purpose": "Global styles with Tailwind imports and custom CSS for fitness theme",
+        "dependencies": [
+          "tailwind.config.ts"
+        ],
+        "estimatedTokens": 2000,
+        "priority": 2
+      },
+      {
+        "path": "lib/types/database.types.ts",
+        "type": "utility",
+        "purpose": "TypeScript types for Supabase database tables and relationships",
+        "dependencies": [],
+        "estimatedTokens": 4000,
+        "priority": 2
+      },
+      {
+        "path": "lib/types/index.ts",
+        "type": "utility",
+        "purpose": "Application-specific types for workouts, exercises, and user data",
+        "dependencies": [
+          "lib/types/database.types.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 2
+      },
+      {
+        "path": "lib/utils/index.ts",
+        "type": "utility",
+        "purpose": "General utility functions including date formatting and calculations",
+        "dependencies": [],
+        "estimatedTokens": 3000,
+        "priority": 2
+      },
+      {
+        "path": "lib/supabase/client.ts",
+        "type": "utility",
+        "purpose": "Supabase client configuration for browser usage",
+        "dependencies": [
+          "lib/types/database.types.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 2
+      },
+      {
+        "path": "lib/supabase/server.ts",
+        "type": "utility",
+        "purpose": "Server-side Supabase client with cookies integration",
+        "dependencies": [
+          "lib/types/database.types.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 2
+      },
+      {
+        "path": "lib/store/auth-store.ts",
+        "type": "utility",
+        "purpose": "Zustand store for authentication state management",
+        "dependencies": [
+          "lib/types/index.ts",
+          "lib/supabase/client.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 3
+      },
+      {
+        "path": "lib/store/workout-store.ts",
+        "type": "utility",
+        "purpose": "Zustand store for workout data and active workout session",
+        "dependencies": [
+          "lib/types/index.ts",
+          "lib/supabase/client.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 3
+      },
+      {
+        "path": "lib/store/exercise-store.ts",
+        "type": "utility",
+        "purpose": "Zustand store for exercise database and categories",
+        "dependencies": [
+          "lib/types/index.ts",
+          "lib/supabase/client.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 3
+      },
+      {
+        "path": "lib/hooks/use-auth.ts",
+        "type": "utility",
+        "purpose": "Custom hook for authentication operations and state",
+        "dependencies": [
+          "lib/store/auth-store.ts",
+          "lib/supabase/client.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 3
+      },
+      {
+        "path": "lib/hooks/use-workouts.ts",
+        "type": "utility",
+        "purpose": "Custom hook for workout CRUD operations and data fetching",
+        "dependencies": [
+          "lib/store/workout-store.ts",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 3
+      },
+      {
+        "path": "lib/hooks/use-exercises.ts",
+        "type": "utility",
+        "purpose": "Custom hook for exercise database operations",
+        "dependencies": [
+          "lib/store/exercise-store.ts",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 3
+      },
+      {
+        "path": "lib/validations/workout.ts",
+        "type": "utility",
+        "purpose": "Zod schemas for workout form validation",
+        "dependencies": [],
+        "estimatedTokens": 3000,
+        "priority": 3
+      },
+      {
+        "path": "lib/validations/exercise.ts",
+        "type": "utility",
+        "purpose": "Zod schemas for exercise form validation",
+        "dependencies": [],
+        "estimatedTokens": 3000,
+        "priority": 3
+      },
+      {
+        "path": "components/ui/button.tsx",
+        "type": "component",
+        "purpose": "Reusable button component with variants for fitness theme",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/input.tsx",
+        "type": "component",
+        "purpose": "Reusable input component with fitness styling",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/card.tsx",
+        "type": "component",
+        "purpose": "Card component for workout and exercise display",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/dialog.tsx",
+        "type": "component",
+        "purpose": "Modal dialog component for forms and confirmations",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/select.tsx",
+        "type": "component",
+        "purpose": "Select dropdown component for exercise categories",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/badge.tsx",
+        "type": "component",
+        "purpose": "Badge component for exercise categories and workout tags",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 2000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/progress.tsx",
+        "type": "component",
+        "purpose": "Progress bar component for goal tracking",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 2000,
+        "priority": 4
+      },
+      {
+        "path": "components/ui/tabs.tsx",
+        "type": "component",
+        "purpose": "Tabs component for navigation between workout sections",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 4
+      },
+      {
+        "path": "components/layout/header.tsx",
+        "type": "component",
+        "purpose": "Main navigation header with user menu and branding",
+        "dependencies": [
+          "components/ui/button.tsx",
+          "lib/hooks/use-auth.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 5
+      },
+      {
+        "path": "components/layout/sidebar.tsx",
+        "type": "component",
+        "purpose": "Navigation sidebar with workout categories and quick actions",
+        "dependencies": [
+          "components/ui/button.tsx",
+          "lib/hooks/use-auth.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 5
+      },
+      {
+        "path": "components/auth/login-form.tsx",
+        "type": "component",
+        "purpose": "Login form component with email/password authentication",
+        "dependencies": [
+          "components/ui/input.tsx",
+          "components/ui/button.tsx",
+          "lib/hooks/use-auth.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 5
+      },
+      {
+        "path": "components/auth/signup-form.tsx",
+        "type": "component",
+        "purpose": "User registration form with validation",
+        "dependencies": [
+          "components/ui/input.tsx",
+          "components/ui/button.tsx",
+          "lib/hooks/use-auth.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 5
+      },
+      {
+        "path": "components/auth/auth-provider.tsx",
+        "type": "component",
+        "purpose": "Authentication context provider for app-wide auth state",
+        "dependencies": [
+          "lib/hooks/use-auth.ts",
+          "lib/supabase/client.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 5
+      },
+      {
+        "path": "components/workout/workout-card.tsx",
+        "type": "component",
+        "purpose": "Individual workout display card with summary stats",
+        "dependencies": [
+          "components/ui/card.tsx",
+          "components/ui/badge.tsx",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 6
+      },
+      {
+        "path": "components/workout/workout-form.tsx",
+        "type": "component",
+        "purpose": "Form for creating and editing workouts",
+        "dependencies": [
+          "components/ui/input.tsx",
+          "components/ui/button.tsx",
+          "lib/validations/workout.ts"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 6
+      },
+      {
+        "path": "components/workout/exercise-selector.tsx",
+        "type": "component",
+        "purpose": "Component for selecting exercises during workout creation",
+        "dependencies": [
+          "components/ui/select.tsx",
+          "components/ui/dialog.tsx",
+          "lib/hooks/use-exercises.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 6
+      },
+      {
+        "path": "components/workout/set-tracker.tsx",
+        "type": "component",
+        "purpose": "Component for tracking sets, reps, and weight during workouts",
+        "dependencies": [
+          "components/ui/input.tsx",
+          "components/ui/button.tsx",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 6
+      },
+      {
+        "path": "components/workout/workout-timer.tsx",
+        "type": "component",
+        "purpose": "Timer component for rest periods and workout duration",
+        "dependencies": [
+          "components/ui/button.tsx",
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 6
+      },
+      {
+        "path": "components/exercise/exercise-card.tsx",
+        "type": "component",
+        "purpose": "Display card for individual exercises with instructions",
+        "dependencies": [
+          "components/ui/card.tsx",
+          "components/ui/badge.tsx",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 6
+      },
+      {
+        "path": "components/exercise/exercise-form.tsx",
+        "type": "component",
+        "purpose": "Form for creating custom exercises",
+        "dependencies": [
+          "components/ui/input.tsx",
+          "components/ui/select.tsx",
+          "lib/validations/exercise.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 6
+      },
+      {
+        "path": "components/exercise/category-filter.tsx",
+        "type": "component",
+        "purpose": "Filter component for exercise categories",
+        "dependencies": [
+          "components/ui/select.tsx",
+          "components/ui/badge.tsx",
+          "lib/hooks/use-exercises.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 6
+      },
+      {
+        "path": "components/charts/progress-chart.tsx",
+        "type": "component",
+        "purpose": "Line chart component for tracking progress over time",
+        "dependencies": [
+          "lib/types/index.ts",
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 7
+      },
+      {
+        "path": "components/charts/strength-chart.tsx",
+        "type": "component",
+        "purpose": "Bar chart for strength progression visualization",
+        "dependencies": [
+          "lib/types/index.ts",
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 7
+      },
+      {
+        "path": "components/charts/volume-chart.tsx",
+        "type": "component",
+        "purpose": "Chart component for workout volume tracking",
+        "dependencies": [
+          "lib/types/index.ts",
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 7
+      },
+      {
+        "path": "components/dashboard/stats-overview.tsx",
+        "type": "component",
+        "purpose": "Dashboard widget showing key fitness statistics",
+        "dependencies": [
+          "components/ui/card.tsx",
+          "components/ui/progress.tsx",
+          "lib/hooks/use-workouts.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 7
+      },
+      {
+        "path": "components/dashboard/recent-workouts.tsx",
+        "type": "component",
+        "purpose": "Widget displaying recent workout history",
+        "dependencies": [
+          "components/workout/workout-card.tsx",
+          "lib/hooks/use-workouts.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 7
+      },
+      {
+        "path": "components/goals/goal-form.tsx",
+        "type": "component",
+        "purpose": "Form for creating and editing fitness goals",
+        "dependencies": [
+          "components/ui/input.tsx",
+          "components/ui/select.tsx",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 6000,
+        "priority": 7
+      },
+      {
+        "path": "components/goals/goal-card.tsx",
+        "type": "component",
+        "purpose": "Display card for individual goals with progress tracking",
+        "dependencies": [
+          "components/ui/card.tsx",
+          "components/ui/progress.tsx",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 7
+      },
+      {
+        "path": "app/layout.tsx",
+        "type": "page",
+        "purpose": "Root layout with authentication provider and global navigation",
+        "dependencies": [
+          "app/globals.css",
+          "components/auth/auth-provider.tsx",
+          "components/layout/header.tsx"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 8
+      },
+      {
+        "path": "app/page.tsx",
+        "type": "page",
+        "purpose": "Dashboard homepage with stats overview and recent workouts",
+        "dependencies": [
+          "components/dashboard/stats-overview.tsx",
+          "components/dashboard/recent-workouts.tsx"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 8
+      },
+      {
+        "path": "app/loading.tsx",
+        "type": "page",
+        "purpose": "Global loading component with fitness-themed spinner",
+        "dependencies": [
+          "lib/utils/index.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 8
+      },
+      {
+        "path": "app/error.tsx",
+        "type": "page",
+        "purpose": "Global error boundary with user-friendly error messages",
+        "dependencies": [
+          "components/ui/button.tsx"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 8
+      },
+      {
+        "path": "app/auth/login/page.tsx",
+        "type": "page",
+        "purpose": "Login page with authentication form",
+        "dependencies": [
+          "components/auth/login-form.tsx"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 8
+      },
+      {
+        "path": "app/auth/signup/page.tsx",
+        "type": "page",
+        "purpose": "User registration page",
+        "dependencies": [
+          "components/auth/signup-form.tsx"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 8
+      },
+      {
+        "path": "app/workouts/page.tsx",
+        "type": "page",
+        "purpose": "Workout history page with filtering and search",
+        "dependencies": [
+          "components/workout/workout-card.tsx",
+          "lib/hooks/use-workouts.ts"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 9
+      },
+      {
+        "path": "app/workouts/new/page.tsx",
+        "type": "page",
+        "purpose": "Create new workout page with exercise selection",
+        "dependencies": [
+          "components/workout/workout-form.tsx",
+          "components/workout/exercise-selector.tsx"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 9
+      },
+      {
+        "path": "app/workouts/[id]/page.tsx",
+        "type": "page",
+        "purpose": "Individual workout detail and edit page",
+        "dependencies": [
+          "components/workout/workout-form.tsx",
+          "components/workout/set-tracker.tsx"
+        ],
+        "estimatedTokens": 8000,
+        "priority": 9
+      },
+      {
+        "path": "app/workouts/active/page.tsx",
+        "type": "page",
+        "purpose": "Active workout session page with timer and set tracking",
+        "dependencies": [
+          "components/workout/set-tracker.tsx",
+          "components/workout/workout-timer.tsx"
+        ],
+        "estimatedTokens": 8000,
+        "priority": 9
+      },
+      {
+        "path": "app/exercises/page.tsx",
+        "type": "page",
+        "purpose": "Exercise database page with categories and search",
+        "dependencies": [
+          "components/exercise/exercise-card.tsx",
+          "components/exercise/category-filter.tsx"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 9
+      },
+      {
+        "path": "app/exercises/[id]/page.tsx",
+        "type": "page",
+        "purpose": "Individual exercise detail page with instructions and history",
+        "dependencies": [
+          "components/exercise/exercise-card.tsx",
+          "components/charts/progress-chart.tsx"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 9
+      },
+      {
+        "path": "app/progress/page.tsx",
+        "type": "page",
+        "purpose": "Progress tracking page with interactive charts and analytics",
+        "dependencies": [
+          "components/charts/progress-chart.tsx",
+          "components/charts/strength-chart.tsx",
+          "components/charts/volume-chart.tsx"
+        ],
+        "estimatedTokens": 8000,
+        "priority": 9
+      },
+      {
+        "path": "app/goals/page.tsx",
+        "type": "page",
+        "purpose": "Goals management page for setting and tracking fitness goals",
+        "dependencies": [
+          "components/goals/goal-card.tsx",
+          "components/goals/goal-form.tsx"
+        ],
+        "estimatedTokens": 7000,
+        "priority": 9
+      },
+      {
+        "path": "app/api/auth/callback/route.ts",
+        "type": "api",
+        "purpose": "Supabase authentication callback handler",
+        "dependencies": [
+          "lib/supabase/server.ts"
+        ],
+        "estimatedTokens": 3000,
+        "priority": 10
+      },
+      {
+        "path": "app/api/workouts/route.ts",
+        "type": "api",
+        "purpose": "API routes for workout CRUD operations",
+        "dependencies": [
+          "lib/supabase/server.ts",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 5000,
+        "priority": 10
+      },
+      {
+        "path": "app/api/exercises/route.ts",
+        "type": "api",
+        "purpose": "API routes for exercise database operations",
+        "dependencies": [
+          "lib/supabase/server.ts",
+          "lib/types/index.ts"
+        ],
+        "estimatedTokens": 4000,
+        "priority": 10
+      }
+    ],
+    "totalFiles": 57,
+    "estimatedTokens": 284000,
+    "generationOrder": [
+      "next.config.js",
+      "tsconfig.json",
+      ".env.local.example",
+      "components/ui/tabs.tsx",
+      "components/layout/sidebar.tsx",
+      "components/exercise/exercise-form.tsx",
+      "lib/validations/exercise.ts",
+      "app/layout.tsx",
+      "app/globals.css",
+      "tailwind.config.ts",
+      "components/auth/auth-provider.tsx",
+      "components/layout/header.tsx",
+      "app/page.tsx",
+      "components/dashboard/stats-overview.tsx",
+      "components/dashboard/recent-workouts.tsx",
+      "app/loading.tsx",
+      "app/error.tsx",
+      "app/auth/login/page.tsx",
+      "components/auth/login-form.tsx",
+      "app/auth/signup/page.tsx",
+      "components/auth/signup-form.tsx",
+      "lib/hooks/use-auth.ts",
+      "lib/store/auth-store.ts",
+      "app/workouts/page.tsx",
+      "lib/hooks/use-workouts.ts",
+      "lib/store/workout-store.ts",
+      "components/workout/workout-card.tsx",
+      "app/workouts/new/page.tsx",
+      "components/workout/exercise-selector.tsx",
+      "components/ui/dialog.tsx",
+      "app/workouts/[id]/page.tsx",
+      "components/workout/workout-form.tsx",
+      "lib/validations/workout.ts",
+      "app/workouts/active/page.tsx",
+      "components/workout/set-tracker.tsx",
+      "components/workout/workout-timer.tsx",
+      "components/ui/button.tsx",
+      "app/exercises/page.tsx",
+      "components/exercise/category-filter.tsx",
+      "lib/hooks/use-exercises.ts",
+      "lib/store/exercise-store.ts",
+      "lib/supabase/client.ts",
+      "app/exercises/[id]/page.tsx",
+      "components/exercise/exercise-card.tsx",
+      "components/ui/badge.tsx",
+      "app/progress/page.tsx",
+      "components/charts/progress-chart.tsx",
+      "components/charts/strength-chart.tsx",
+      "components/charts/volume-chart.tsx",
+      "app/goals/page.tsx",
+      "components/goals/goal-card.tsx",
+      "components/ui/card.tsx",
+      "components/ui/progress.tsx",
+      "components/goals/goal-form.tsx",
+      "components/ui/input.tsx",
+      "components/ui/select.tsx",
+      "lib/utils/index.ts",
+      "app/api/auth/callback/route.ts",
+      "app/api/workouts/route.ts",
+      "app/api/exercises/route.ts",
+      "lib/supabase/server.ts",
+      "lib/types/index.ts",
+      "lib/types/database.types.ts"
+    ],
+    "dependencies": {},
+    "supabaseConfig": {
+      "needsDatabase": true,
+      "tables": [
+        {
+          "name": "profiles",
+          "purpose": "User profile information and preferences",
+          "columns": [
+            "id",
+            "email",
+            "full_name",
+            "avatar_url",
+            "created_at",
+            "updated_at"
+          ]
+        },
+        {
+          "name": "exercise_categories",
+          "purpose": "Categories for organizing exercises",
+          "columns": [
+            "id",
+            "name",
+            "description",
+            "created_at"
+          ]
+        },
+        {
+          "name": "exercises",
+          "purpose": "Exercise database with instructions and metadata",
+          "columns": [
+            "id",
+            "name",
+            "description",
+            "instructions",
+            "category_id",
+            "muscle_groups",
+            "equipment",
+            "difficulty",
+            "created_at"
+          ]
+        },
+        {
+          "name": "workouts",
+          "purpose": "User workout sessions",
+          "columns": [
+            "id",
+            "user_id",
+            "name",
+            "description",
+            "date",
+            "duration",
+            "status",
+            "created_at",
+            "updated_at"
+          ]
+        },
+        {
+          "name": "workout_exercises",
+          "purpose": "Exercises within a workout session",
+          "columns": [
+            "id",
+            "workout_id",
+            "exercise_id",
+            "order",
+            "created_at"
+          ]
+        },
+        {
+          "name": "workout_sets",
+          "purpose": "Individual sets within workout exercises",
+          "columns": [
+            "id",
+            "workout_exercise_id",
+            "set_number",
+            "reps",
+            "weight",
+            "duration",
+            "rest_time",
+            "completed"
+          ]
+        },
+        {
+          "name": "goals",
+          "purpose": "User fitness goals and targets",
+          "columns": [
+            "id",
+            "user_id",
+            "title",
+            "description",
+            "target_value",
+            "current_value",
+            "unit",
+            "deadline",
+            "status",
+            "created_at",
+            "updated_at"
+          ]
+        },
+        {
+          "name": "personal_records",
+          "purpose": "User personal bests and achievements",
+          "columns": [
+            "id",
+            "user_id",
+            "exercise_id",
+            "record_type",
+            "value",
+            "unit",
+            "achieved_at",
+            "workout_id"
+          ]
+        }
+      ],
+      "authConfig": {
+        "providers": [
+          "email"
+        ],
+        "redirectUrls": [
+          "http://localhost:3000/auth/callback"
+        ],
+        "siteUrl": "http://localhost:3000"
+      },
+      "storageConfig": {
+        "buckets": [
+          {
+            "name": "exercise-images",
+            "public": true,
+            "purpose": "Store exercise demonstration images"
+          },
+          {
+            "name": "user-avatars",
+            "public": true,
+            "purpose": "User profile pictures"
+          }
+        ]
+      }
+    }
+  },
+  "cached": false,
+  "duration": 64166,
+  "tokensUsed": 7027
+}
